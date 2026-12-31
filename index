@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美安超連鎖快速工具</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--washi:#f7f1e8;--paper:#fffcf7;--sumi:#43342b;--cha:#7d6757;--kaki:#a9522f;--kin:#c9a77c;--line:#e6d8c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--washi);color:var(--sumi);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:520px;margin:0 auto;padding:48px 20px 64px}
+header{text-align:center;margin-bottom:36px}
+h1{font:700 1.6rem/1.5 "Noto Serif TC",serif;letter-spacing:.12em;margin:0;text-wrap:balance}
+header::after{content:"";display:block;width:40px;height:2px;background:var(--kaki);margin:16px auto 0}
+.item{display:block;background:var(--paper);border:1px solid var(--line);border-radius:4px;margin-bottom:14px;color:inherit;text-decoration:none}
+.row{display:flex;gap:16px;align-items:center;padding:18px}
+.num{flex:none;width:36px;height:36px;border:1px solid var(--kin);border-radius:50%;display:grid;place-items:center;font:500 1rem "Noto Serif TC",serif;color:var(--kaki)}
+.text{flex:1;min-width:0}
+.name{display:block;font:700 1.08rem/1.6 "Noto Serif TC",serif;letter-spacing:.04em}
+.desc{display:block;font-size:.88rem;color:var(--cha)}
+.mark{flex:none;color:var(--kaki);font-size:1.3rem}
+a.item:hover,details.item:hover{border-color:var(--kaki)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--kaki);outline-offset:3px}
+.pending{border-style:dashed;background:transparent}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary .mark::after{content:"＋"}
+details[open] summary .mark::after{content:"−"}
+ul{list-style:none;margin:0 18px;padding:4px 0 12px;border-top:1px solid var(--line)}
+li{padding:12px 0 12px 18px;border-bottom:1px dotted var(--line);position:relative}
+li:last-child{border-bottom:0}
+li::before{content:"";position:absolute;left:2px;top:23px;width:6px;height:6px;background:var(--kin);transform:rotate(45deg)}
+</style>
+</head>
+<body>
+<main>
+<header><h1>美安超連鎖快速工具</h1></header>
+
+<a class="item" href="https://tw.unfranchise.com/?" target="_blank" rel="noopener">
+  <span class="row"><span class="num">一</span><span class="text">
+    <span class="name">後台超連鎖系統</span>
+    <span class="desc">BV類產品下單・團隊點數配置・課程・行政</span>
+  </span><span class="mark" aria-hidden="true">›</span></span>
+</a>
+
+<a class="item" href="https://www.markettaiwan.com.tw" target="_blank" rel="noopener">
+  <span class="row"><span class="num">二</span><span class="text">
+    <span class="name">前台美安 Market</span>
+    <span class="desc">IBV夥伴商店下單</span>
+  </span><span class="mark" aria-hidden="true">›</span></span>
+</a>
+
+<div class="item pending">
+  <span class="row"><span class="num">三</span><span class="text">
+    <span class="name">推薦新夥伴的廠商－代購類資源</span>
+    <span class="desc">日本・韓國・香港・高IBV點數推薦<br>（連結準備中）</span>
+  </span></span>
+</div>
+
+<a class="item" href="https://yuting821201.github.io/my-system/mynewpartner" target="_blank" rel="noopener">
+  <span class="row"><span class="num">四</span><span class="text">
+    <span class="name">邀請他人加入超連鎖 SOP</span>
+    <span class="desc">當你想要邀請他人加入超連鎖體制，請每一個步驟都要跟著完成</span>
+  </span><span class="mark" aria-hidden="true">›</span></span>
+</a>
+
+<details class="item">
+  <summary class="row"><span class="num">五</span><span class="text">
+    <span class="name">空間資源運用</span>
+    <span class="desc">各上級的資源群組清單</span>
+  </span><span class="mark" aria-hidden="true"></span></summary>
+  <ul>
+    <li>環遊世界飛起來—瑋伶體系想發展的夥伴<span class="desc">群組內可以互相交流選品零售招募</span></li>
+    <li>夢想實現家—Jackie體系想發展的夥伴</li>
+    <li>YH百萬體系群</li>
+    <li>環遊智囊團—求幫忙</li>
+    <li>夢想攝影棚—跑劇本群</li>
+    <li>各家廠商社群</li>
+    <li>各個夥伴的經營群組</li>
+  </ul>
+</details>
+</main>
+</body>
+</html>
